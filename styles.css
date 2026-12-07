@@ -2571,3 +2571,16 @@ img {
   }
 }
 
+
+/* Privacy policy */ 
+.footer-privacy { margin: 12px 0; }
+.footer-privacy a { color: #e6d3a3; text-decoration: underline; }
+.privacy-signup-note { font-size: .9rem; margin: 12px 0 0; }
+.privacy-signup-note a { color: inherit; text-decoration: underline; }
+.privacy-policy-content { width: min(90%, 860px); margin: 48px auto 72px; padding: clamp(20px, 4vw, 48px); box-sizing: border-box; background: var(--soft-cream); border: 1px solid var(--border); border-top: 3px solid var(--gold); color: var(--dark); line-height: 1.7; overflow-wrap: anywhere; }
+.privacy-policy-content h2 { margin: 1.6em 0 .6em; font-size: 1.5rem; }
+.privacy-policy-content h3 { margin: 1.2em 0 .5em; font-size: 1.15rem; }
+.privacy-policy-content p { margin: 0 0 1em; }
+.privacy-policy-content ul { padding-left: 1.5em; margin-bottom: 1em; list-style: disc; }
+.privacy-policy-content a { color: var(--brown); text-decoration: underline; }
+.privacy-policy-content address { font-style: normal; margin-bottom: 1em; }
